@@ -1,0 +1,1 @@
+# Rig_Linear---Sensores-e-Transdutores
